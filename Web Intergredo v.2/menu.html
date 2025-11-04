@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WAYAYO - Menú</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><img src="img/logo.png" class="logo-img"> WAYAYO</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html" class="active">Comidas</a></li>
+        <li><a href="cervezas.html">Cervezas</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+      </ul>
+    </nav>
+    <div id="carrito-icono" class="carrito-icon">🛒 <span id="carrito-count">0</span></div>
+  </header>
+
+  <main class="container">
+    <section class="menu-comida">
+      <h2>Menú de Comidas</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="img/sopaverde.jpg" alt="Picada">
+          <h3>Sopa Verde</h3>
+          <p>Caldo de papa y queso con el color y sabor intenso de hierbas andinas frescas (paico/huacatay).</p>
+          <div class="menu-meta">
+            <div class="price">S/ 10.00</div>
+            <button class="btn-agregar" data-producto="Sopa Verde" data-precio="10">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/caldo-cabeza.jpg" alt="Hamburguesa">
+          <h3>Caldo de Cabeza</h3>
+          <p>Caldo sustancioso y energizante, tradicionalmente de cabeza de cordero, cocido lentamente con mote o arroz y hierbas. El famoso "levanta-muertos".</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Caldo de Cabeza" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/caldo-gallina.jpg" alt="Papas">
+          <h3>Caldo de Gallina</h3>
+          <p>Sopa reconstituyente con presa de gallina, fideos, papa y un toque de kión.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Caldo de Gallina" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/lechon.jpg" alt="Papas">
+          <h3>Lechón Andino</h3>
+          <p>Una celebración de sabor con tradición.</p>
+            <p>Cocido lentamente en horno para lograr una piel perfectamente crocante y una carne excepcionalmente tierna y jugosa. 
+            Se marina con una mezcla potente de ajíes, ajo, hierbas andinas y, a menudo, chicha de jora.
+            Ideal para compartir, se sirve con papas doradas, mote o tamales.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Lechón Andino" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/causa.jpg" alt="Papas">
+          <h3>Causa Limeña</h3>
+          <p>Pastel frío de puré de papa amarilla sazonado con ají y limón, tradicionalmente relleno de pollo o atún y palta. ¡Entrada icónica!</p>
+          <div class="menu-meta">
+            <div class="price">S/ 14.00</div>
+            <button class="btn-agregar" data-producto="Causa Limeña" data-precio="14">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/ceviche01.jpg" alt="Papas">
+          <h3>Ceviche</h3>
+          <p>Pescado blanco fresco marinado al instante en el intenso jugo del limón peruano 
+            , con cebolla roja, ají y cilantro. Se acompaña con choclo y camote. ¡Fresco e icónico!</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Ceviche" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/anticucho.png" alt="Papas">
+          <h3>Anticuchos</h3>
+          <p>Brocheta de trozos de corazón de res, marinados intensamente en ají panca y especias, 
+            y asados a la parrilla. Un sabor ahumado y picante, emblema de las tradiciones criollas.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Anticuchos" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/chicharron.jpg" alt="Papas">
+          <h3>Chicharron Dorado</h3>
+          <p>Trozos de cerdo cocinados en su propia grasa hasta lograr una carne tierna y una piel crujiente. 
+            Clásico de los desayunos peruanos, se acompaña con camote frito y zarza criolla.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 16.00</div>
+            <button class="btn-agregar" data-producto="Chicharron Dorado" data-precio="16">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/cuy.jpg" alt="Papas">
+          <h3>Cuy Dorado</h3>
+          <p>Cuy entero sazonado con especias andinas, horneado lentamente hasta lograr una piel perfectamente dorada y crujiente. 
+            Un plato de fiesta y tradición andina.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 14.00</div>
+            <button class="btn-agregar" data-producto="Cuy Dorado" data-precio="14">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/pica-cuy.jpg" alt="Papas">
+          <h3>Picante de Cuy</h3>
+          <p>Guiso cremoso y ligeramente picante donde trozos de cuy frito se bañan en una salsa espesa a base de ají panca y maní. 
+            Se sirve con papas y arroz.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 14.50</div>
+            <button class="btn-agregar" data-producto="Picante de Cuy" data-precio="14.50">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/ulluquito.jpg" alt="Papas">
+          <h3>Olluquito con Charqui</h3>
+          <p>Guiso andino tradicional de ollucos cocido con tiras de charqui (carne seca y salada de llama, alpaca o res). 
+            Un clásico sustancioso de la sierra.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 10.00</div>
+            <button class="btn-agregar" data-producto="Olluquito con Charqui" data-precio="10">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/guiso-quinua.jpg" alt="Papas">
+          <h3>Guiso de Quinua</h3>
+          <p>Plato cremoso y altamente nutritivo a base de quinua "grano de oro andino", 
+            aderezado con ají amarillo, papas, leche y queso fresco. Una opción saludable y sustanciosa de la sierra.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 10.00</div>
+            <button class="btn-agregar" data-producto="Guiso de Quinua" data-precio="10">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/humitas.jpg" alt="Papas">
+          <h3>Porción de Humitas</h3>
+          <p>Pasta cremosa hecha a base de choclo fresco molido, que puede ser dulce (con pasas y anís).</p>
+          <div class="menu-meta">
+            <div class="price">S/ 6.50</div>
+            <button class="btn-agregar" data-producto="Porcion de Humitas" data-precio="6.50">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/papa-a-la-huancaina.jpg" alt="Papas">
+          <h3>Papa a la Huancaina</h3>
+          <p>Entrada icónica. Papas sancochadas cubiertas con una salsa cremosa y vibrante hecha a base de ají amarillo, 
+            queso fresco, leche y galletas. Se sirve fría y decorada con huevo duro y aceitunas.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.50</div>
+            <button class="btn-agregar" data-producto="Papa a la Huancaina" data-precio="12.50">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/ocopa.jpg" alt="Papas">
+          <h3>Ocopa</h3>
+          <p>Una salsa cremosa distintiva a base de huacatay (hierba aromática andina), ají amarillo y maní. Sobre papas sancochadas o doradas.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 14.00</div>
+            <button class="btn-agregar" data-producto="Ocopa" data-precio="14">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/pachamanca.jpg" alt="Papas">
+          <h3>Pachamanca</h3>
+          <p>Carnes (cerdo, cordero y/o pollo) marinadas en una mezcla de ajíes, huacatay y especias andinas. 
+            Este manjar se cuece tradicionalmente sobre piedras calientes bajo la tierra, lo que le da un sabor ahumado y una terneza inigualable.
+            Acompañado con papas, camote, habas y humita.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 35.00</div>
+            <button class="btn-agregar" data-producto="Pachamanca" data-precio="35">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/pollo-brasa.jpg" alt="Papas">
+          <h3>Pollo Andino</h3>
+          <p>Pollo marinado por horas con una potente mezcla de hierbas aromáticas andinas como el huacatay y el chincho, lo que le confiere un sabor único e intenso. 
+            Se cocina al horno o a la parrilla hasta quedar jugoso por dentro y dorado por fuera.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 14.00</div>
+            <button class="btn-agregar" data-producto="Pollo Andino" data-precio="14">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/rocoto.jpg" alt="Papas">
+          <h3>Rocoto Relleno</h3>
+          <p> El equilibrio perfecto entre fuego y sabor.</p>
+              <p>Rocoto cuidadosamente despepitado y blanqueado para suavizar su picor, relleno con un jugoso guiso de carne, maní, pasas y especias. 
+              Se gratina con queso fresco cremoso en la cima.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Rocoto Relleno" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/parrilla01.jpg" alt="Papas">
+          <h3>Mix de Carnes</h3>
+          <p> Un festín de sabores ahumados a la parrilla.</p>
+              <p>Selección generosa de carnes marinadas al estilo andino, que incluye lomo de res, pollo de campo, chorizo artesanal y los tradicionales anticuchos de corazón. 
+              Todo cocido a la perfección sobre brasas para un sabor ahumado y jugoso.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 40.00</div>
+            <button class="btn-agregar" data-producto="Mix de Carnes" data-precio="40">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/truchafrita.jpg" alt="Papas">
+          <h3>Trucha Frita</h3>
+          <p>Del río andino a tu mesa.</p>
+          <p>Trucha fresca, ligeramente enharinada y frita hasta obtener una piel crocante y una carne suave y jugosa. 
+              Destaca por su sabor limpio y fresco, siendo uno de los platos de pescado más populares de la sierra.
+              Acompañada de papas doradas o sancochadas, arroz y nuestra ensalada fresca andina.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Trucha Frita" data-precio="12">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+<!-- Parte de comida de snacks -->
+    <section class="container">
+      <h2>Snacks / Taproom</h2>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="img/sn01.jpg" alt="Picada">
+          <h3>Chips de Papas Nativas</h3>
+          <p>Delicados chips elaborados con papas nativas peruanas seleccionadas, cortadas finamente y 
+            fritas hasta lograr una textura ultra-crujiente. 
+            Ligeramente saladas y perfectas para picar.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Chips de Papas Nativas" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/sn2.jpg" alt="Picada">
+          <h3>Papas Fritas con Salsas Peruanas</h3>
+          <p>Generosa porción de papas de corte grueso o en bastones, 
+            fritas a la perfección hasta quedar doradas por fuera y suaves por dentro.</p>
+          <p>Incluye un trío de salsas peruanas:</p>
+          <p>Ají de Pollería: Cremosa y ligeramente picante.</p>
+          <p>Mayonesa de la Casa: Suave y especiada. Kétchup / Mostaza.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 10.00</div>
+            <button class="btn-agregar" data-producto="Papas Fritas con Salsas Peruanas" data-precio="10">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/sn3.jpg" alt="Picada">
+          <h3>Pollo Broaster</h3>
+          <p>El pollo frito peruano: ¡Jugoso por dentro, extra-crujiente por fuera!</p>
+          <p>Piezas de pollo marinadas con especias criollas, ajo, kión y mostaza, y 
+            luego apanadas con una doble capa que garantiza una textura súper crocante. 
+            Se fríe a la perfección, asegurando un interior tierno.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Pollo Broaster" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/sn4.jpg" alt="Picada">
+          <h3>Mix Dulce y Cervezas Artesanales</h3>
+          <p>El maridaje perfecto: La dulzura criolla con la innovación cervecera.</p>
+          <p>Disfruta de una selección de mini-postres peruanos tradicionales, 
+            diseñados para complementar el perfil aromático de nuestras mejores Cervezas Artesanales peruanas.</p>
+            <p>Incluye:</p>
+              <p>⇒ Mini Pasteles: Porciones de Suspiro a la Limeña (cremosidad y merengue) y Alfajores (dulce de leche con textura suave).</p>
+              <p>⇒ Cervezas Artesanales (a elegir): Variedades peruanas que destacan, como una IPA de notas frutales, 
+              o una Stout con toques de granos andinos/cacao.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 22.00</div>
+            <button class="btn-agregar" data-producto="Mix Dulce y Cervezas Artesanales" data-precio="22">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/sn5.jpg" alt="Picada">
+          <h3>Salchicha Dorada (Huachana)</h3>
+          <p>El snack criollo más adictivo con un toque andino.</p>
+          <p>Crujientes cortes de Salchicha Huachana la "Salchicha Dorada", hecha con carne de cerdo y especias, 
+            fritos y servidos con una generosa porción de papas fritas doradas.</p>
+          <p> ⇒ Acompañado con cremas peruanas a elegir: Mayonesa de la casa, Mostaza-Miel o nuestra infaltable Ají de Pollería.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 12.00</div>
+            <button class="btn-agregar" data-producto="Salchicha Dorada (Huachana)" data-precio="12">Agregar</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="img/sn6.jpg" alt="Picada">
+          <h3>Mix de Embutidos (Hot Dogs y Salchichas)</h3>
+          <p>El trío criollo crujiente: Perfecto para compartir.</p>
+          <p>Una generosa porción de papas fritas doradas, coronada con una deliciosa mezcla de cortes de embutidos:</p>
+          <p> ⇒ Hot Dog Clásico (tipo Frankfurt o Vienesa).</p>
+          <p> ⇒ Salchicha Huachana (la "Dorada" de sabor intenso).</p>
+          <p> ⇒ Chorizo Artesanal o Salchicha Polaca (para un toque ahumado).</p>
+          <div class="menu-meta">
+            <div class="price">S/ 22.00</div>
+            <button class="btn-agregar" data-producto="Mix de Embutidos (Hot Dogs y Salchichas)" data-precio="22">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- carrito + modal (compartidos) -->
+  <div id="carrito-panel" class="carrito-panel">
+    <div class="carrito-header"><strong>Tu Carrito</strong><button id="cerrar-carrito" class="btn-close">✖</button></div>
+    <div id="carrito-items" class="carrito-items"></div>
+    <div class="carrito-total">Total: S/ <span id="carrito-total">0.00</span></div>
+    <button id="btn-yape" class="btn-pagar">Pagar con Yape</button>
+  </div>
+  <div id="overlay" class="overlay" style="display:none;"></div>
+
+  <!-- modal yape (reutilizable) -->
+  <div id="modal-yape" class="modal">
+    <div class="modal-inner">
+      <button id="cerrar-modal" class="btn-close">✖</button>
+      <h3>Pago con Yape</h3>
+      <img src="img/yapeqr.jpeg" alt="QR Yape" class="qr-img">
+      <form id="form-yape" class="form-yape">
+        <input id="nombre-yape" name="nombre" type="text" placeholder="Nombre completo" required>
+        <input id="email-yape" name="email" type="email" placeholder="Correo" required>
+        <input id="monto-pago" name="monto" type="text" readonly>
+        <button type="submit" class="btn-primary">Enviar confirmación</button>
+      </form>
+    </div>
+  </div>
+      <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Columna 1: Información de contacto -->
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>📍 Chupaca, Junín - Perú</p>
+        <p>📞 +51 987 654 321</p>
+        <p>📧 contacto@wayayo.com</p>
+      </div>
+
+      <!-- Columna 2: Enlaces útiles -->
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="comidas.html">Comidas</a></li>
+          <li><a href="cervezas.html">Cervezas</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Soporte y políticas -->
+      <div class="footer-section">
+        <h3>Soporte</h3>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="mailto:soporte@wayayo.com">Atención al Cliente</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 WAYAYO. Todos los derechos reservados.</p>
+      <p>Desarrollado con 🍺 por <strong>Jose Angel</strong></p>
+    </div>
+    
+    <div class="footer-social">
+      <a href="https://www.facebook.com/cerveceriawayayo"><img src="img/facebook.png" alt="Facebook" width="24"></img>
+      <a href="#"><img src="img/instagram.png" alt="Instagram" width="24"></a>
+      <a href="#"><img src="img/tiktok.png" alt="TikTok" width="24"></a>
+    </div> 
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

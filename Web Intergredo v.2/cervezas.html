@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WAYAYO - Cervezas</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><img src="img/logo.png" class="logo-img"> WAYAYO</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Comidas</a></li>
+        <li><a href="cervezas.html" class="active">Cervezas</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+      </ul>
+    </nav>
+    <div id="carrito-icono" class="carrito-icon">🛒 <span id="carrito-count">0</span></div>
+  </header>
+
+  <main class="container">
+    <section class="cervezas">
+      <h2>Nuestras Cervezas</h2>
+      <div class="cerveza-grid">
+        <article class="cerveza-card">
+          <img src="img/red ale.jpg" alt="Blonde Ale">
+          <h3>Red Ale</h3>
+          <p>Reconocible por su hermoso color ámbar o cobrizo. 
+            Su sabor es un equilibrio perfecto entre maltas caramelizadas que aportan notas dulces y un final seco y suave.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Red Ale" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="cerveza-card">
+          <img src="img/ipa.jpg" alt="Honey Beer">
+          <h3>IPA</h3>
+          <p>La reina de los lúpulos. Intensa y aromática, desprende notas cítricas, 
+            frutales o resinosas. Su sabor es predominantemente amargo, con un final seco que invita a otro sorbo.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="IPA" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="cerveza-card">
+          <img src="img/Hidromiel.jpg" alt="Andina de Quinua">
+          <h3>Hidromiel</h3>
+          <p>La bebida fermentada más antigua. Elaborada con miel, agua y levaduras. 
+            Su perfil es dulce, floral y afrutado, con una complejidad elegante que recuerda a sus orígenes ancestrales.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Hidromiel" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="cerveza-card">
+          <img src="img/stout.jpg" alt="Porter">
+          <h3>STOUT</h3>
+          <p>Oscura, robusta y cremosa. Con aromas a café, chocolate tostado y malta. 
+            Su cuerpo es denso, pero su perfil puede variar desde seco y suave hasta intensamente complejo.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="STOUT" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="cerveza-card">
+          <img src="img/rubia.jpg" alt="Andina de Quinua">
+          <h3>Cerveza Rubia</h3>
+          <p>La cerveza más clásica y refrescante. De color dorado brillante, sutilmente maltosa y con un amargor muy suave. 
+            Es tu compañera ideal para cualquier ocasión.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Cerveza Rubia" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        <article class="cerveza-card">
+          <img src="img/pilsener.jpg" alt="Porter">
+          <h3>Pilsener</h3>
+          <p>El origen de las lagers doradas. De un color amarillo pálido con un aroma herbal y floral distintivo.
+            Ofrece un sabor limpio, refrescante y un amargor equilibrado que la hace inmensamente bebible.</p>
+          <div class="menu-meta">
+            <div class="price">S/ 15.00</div>
+            <button class="btn-agregar" data-producto="Pilsener" data-precio="15">Agregar</button>
+          </div>
+        </article>
+
+        
+      </div>
+    </section>
+  </main>
+
+<!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Columna 1: Información de contacto -->
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>📍 Chupaca, Junín - Perú</p>
+        <p>📞 +51 987 654 321</p>
+        <p>📧 contacto@wayayo.com</p>
+      </div>
+
+      <!-- Columna 2: Enlaces útiles -->
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="comidas.html">Comidas</a></li>
+          <li><a href="cervezas.html">Cervezas</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Soporte y políticas -->
+      <div class="footer-section">
+        <h3>Soporte</h3>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="mailto:soporte@wayayo.com">Atención al Cliente</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 WAYAYO. Todos los derechos reservados.</p>
+      <p>Desarrollado con 🍺 por <strong>Jose Angel</strong></p>
+    </div>
+    
+    <div class="footer-social">
+      <a href="https://www.facebook.com/cerveceriawayayo"><img src="img/facebook.png" alt="Facebook" width="24"></img>
+      <a href="#"><img src="img/instagram.png" alt="Instagram" width="24"></a>
+      <a href="#"><img src="img/tiktok.png" alt="TikTok" width="24"></a>
+    </div> 
+  </footer>
+
+
+
+
+  <!-- carrito + modal -->
+  <div id="carrito-panel" class="carrito-panel">
+    <div class="carrito-header"><strong>Tu Carrito</strong><button id="cerrar-carrito" class="btn-close">✖</button></div>
+    <div id="carrito-items" class="carrito-items"></div>
+    <div class="carrito-total">Total: S/ <span id="carrito-total">0.00</span></div>
+    <button id="btn-yape" class="btn-pagar">Pagar con Yape</button>
+  </div>
+  <div id="overlay" class="overlay" style="display:none;"></div>
+
+  <div id="modal-yape" class="modal">
+    <div class="modal-inner">
+      <button id="cerrar-modal" class="btn-close">✖</button>
+      <h3>Pago con Yape</h3>
+      <img src="img/yapeqr.jpeg" alt="QR Yape" class="qr-img">
+      <form id="form-yape" class="form-yape">
+        <input id="nombre-yape" name="nombre" type="text" placeholder="Nombre completo" required>
+        <input id="email-yape" name="email" type="email" placeholder="Correo" required>
+        <input id="monto-pago" name="monto" type="text" readonly>
+        <button type="submit" class="btn-primary">Enviar confirmación</button>
+      </form>
+    </div>
+  </div>
+
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

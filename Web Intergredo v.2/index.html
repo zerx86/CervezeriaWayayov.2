@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WAYAYO - Cervecería Artesanal</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.png" alt="WAYAYO" class="logo-img"> WAYAYO
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="menu.html">Comidas</a></li>
+        <li><a href="cervezas.html">Cervezas</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+      </ul>
+    </nav>
+
+    <div id="carrito-icono" class="carrito-icon">🛒 <span id="carrito-count">0</span></div>
+  </header>
+
+  <main>
+    <section class="hero banner">
+      <div class="banner-content">
+        <h1>WAYAYO</h1>
+        <p>Cervecería artesanal · Chupaca, Junín</p>
+        <p class="lead">Cervezas con identidad regional y experiencias de cata.</p>
+        <!--<a href="cervezas.html" class="btn-primary">Ver Cervezas</a>-->
+      </div>
+    </section>
+
+    <section class="sobre-empresa container">
+      <h2>Sobre Nosotros</h2>
+      <p>
+      WAYAYO es una cervecería artesanal ubicada en Chupaca, inspirada en la riqueza cultural de la sierra central.
+      Elaboramos nuestras cervezas con ingredientes locales y técnicas tradicionales. Ofrecemos recorridos por la planta,
+      degustaciones guiadas y maridajes que conectan sabor con historia y cultura.
+      </p>
+      <img src="img/logo.png" alt="">
+    </section>
+
+<!-- ====== CARRUSEL ====== -->
+<section class="carousel-section">
+  <h2>Nuestras Cervezas Artesanales 🍻</h2>
+  <div class="carousel-container">
+    <button class="carousel-btn prev">❮</button>
+    <div class="carousel">
+      <div class="carousel-item">
+        <img src="img/pilsener.jpg" alt="Pilsener">
+        <p>Pilsener - Brillante y refrescante con un amargor limpio y herbal</p>
+      </div>
+      <div class="carousel-item">
+        <img src="img/red ale.jpg" alt="Red Ale">
+        <p>Suave con notas frutales y un final ligeramente tostado</p>
+      </div>
+      <div class="carousel-item">
+        <img src="img/stout.jpg" alt="Porter">
+        <p>Robusta y cremosa con notas a café y chocolate negro</p>
+      </div>
+      <div class="carousel-item">
+        <img src="img/ipa.jpg" alt="Red Ale">
+        <p>IPA - Cítrica y resinosa con un amargor vigoroso y vibrante.</p>
+      </div>
+    </div>
+    <button class="carousel-btn next">❯</button>
+  </div>
+</section>
+
+<!-- ====== mision, vision ====== -->
+  <section class="mision">
+    <h2>MISIÓN</h2>
+    <p>
+      Nuestra misión es anticipar y satisfacer las necesidades de nuestros consumidores, ofreciéndoles productos
+      y experiencias excepcionales a través de la innovación constante, creando valor y superando sus expectativas 
+      en cada interacción.
+    </p>
+  </section>
+
+  <section class="vision">
+    <h2>VISIÓN</h2>
+    <p>
+      Consolidar el legado cervecero de Junín, siendo reconocidos no solo por nuestra excelencia en cada botella, 
+      sino por elevar constantemente los estándares de la cerveza artesanal peruana.
+    </p>
+  </section>
+
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Columna 1: Información de contacto -->
+      <div class="footer-section">
+        <h3>Contacto</h3>
+        <p>📍 Chupaca, Junín - Perú</p>
+        <p>📞 +51 987 654 321</p>
+        <p>📧 contacto@wayayo.com</p>
+      </div>
+
+      <!-- Columna 2: Enlaces útiles -->
+      <div class="footer-section">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="comidas.html">Comidas</a></li>
+          <li><a href="cervezas.html">Cervezas</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Soporte y políticas -->
+      <div class="footer-section">
+        <h3>Soporte</h3>
+        <ul>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="mailto:soporte@wayayo.com">Atención al Cliente</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 WAYAYO. Todos los derechos reservados.</p>
+      <p>Desarrollado con 🍺 por <strong>Jose Angel</strong></p>
+    </div>
+    
+    <div class="footer-social">
+      <a href="https://www.facebook.com/cerveceriawayayo"><img src="img/facebook.png" alt="Facebook" width="24"></img>
+      <a href="#"><img src="img/instagram.png" alt="Instagram" width="24"></a>
+      <a href="#"><img src="img/tiktok.png" alt="TikTok" width="24"></a>
+    </div> 
+  </footer>
+
+<script>
+  const carousel = document.querySelector('.carousel');
+  const prevBtn = document.querySelector('.carousel-btn.prev');
+  const nextBtn = document.querySelector('.carousel-btn.next');
+  const items = document.querySelectorAll('.carousel-item');
+  let index = 0;
+
+  function showSlide(n) {
+    index = (n + items.length) % items.length;
+    carousel.style.transform = `translateX(${-index * 100}%)`;
+  }
+
+  prevBtn.addEventListener('click', () => showSlide(index - 1));
+  nextBtn.addEventListener('click', () => showSlide(index + 1));
+
+  // 🔁 Cambio automático cada 5 segundos
+  setInterval(() => showSlide(index + 1), 7000);
+</script>
+
+
+  </main>
+
+
+  <!-- PANEL CARRITO (común a todas las páginas) -->
+  <div id="carrito-panel" class="carrito-panel">
+    <div class="carrito-header">
+      <strong>Tu Carrito</strong>
+      <button id="cerrar-carrito" class="btn-close">✖</button>
+    </div>
+    <div id="carrito-items" class="carrito-items"></div>
+    <div class="carrito-total">Total: S/ <span id="carrito-total">0.00</span></div>
+    <button id="btn-yape" class="btn-pagar">Pagar con Yape</button>
+  </div>
+
+  <div id="overlay" class="overlay" style="display:none;"></div>
+
+  <!-- MODAL YAPE -->
+  <div id="modal-yape" class="modal">
+    <div class="modal-inner">
+      <button id="cerrar-modal" class="btn-close">✖</button>
+      <h3>Pago con Yape</h3>
+      <p>Escanea el QR (coloca tu imagen) y completa el formulario para confirmar.</p>
+      <img src="img/yapeqr.jpeg" alt="QR Yape" class="qr-img">
+      <form id="form-yape" class="form-yape">
+        <input id="nombre-yape" name="nombre" type="text" placeholder="Nombre completo" required>
+        <input id="email-yape" name="email" type="email" placeholder="Correo" required>
+        <input id="monto-pago" name="monto" type="text" readonly>
+        <button type="submit" class="btn-primary">Enviar confirmación</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- EmailJS SDK + main script -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
